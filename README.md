@@ -5,4 +5,4 @@ The Dark Hordes
 
 Lead fugitive dark sorcerer Gwiti Ha’atel to mastery of the undead hordes.
 
-**(Intermediate level, 17 scenarios.)**
+**(Intermediate level, 16 scenarios.)**
