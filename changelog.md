@@ -3,6 +3,9 @@ The Dark Hordes - Changelog
 
 Version 1.99.2-dev:
 -------------------
+* Language and i18n:
+  * Updated translations: Japanese.
+
 * Scenarios:
   * 11 - An Orcish Coup:
     * Fixed the incorrect number of turns for the dialogue.
