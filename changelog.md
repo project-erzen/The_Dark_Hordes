@@ -10,6 +10,7 @@ Version 1.99.2-dev:
     * Fixed a bug where defeating Oworaent does not trigger victory.
   * 15 - Showdown by Dan'Tonk:
     * Fixed a bug where defeating Erogaent/Caethbar does not trigger the "morgorath rises" event.
+    * Added guard units for Morgorath.
 
 
 Version 1.99.2:
