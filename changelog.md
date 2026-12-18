@@ -3,6 +3,9 @@ The Dark Hordes - Changelog
 
 Version 1.99.2-dev:
 -------------------
+* Scenarios:
+  * 11 - An Orcish Coup:
+    * Fixed the incorrect number of turns for the dialogue.
 
 
 Version 1.99.2:
