@@ -6,6 +6,10 @@ Version 1.99.3-dev:
 * Language and i18n:
   * Updated translations: Japanese.
 
+* Units:
+  * Changed Susanne's trait from dextrous to resilient.
+  * Implemented AMLAs for Susanne (experimental).
+
 
 Version 1.99.3:
 ---------------
