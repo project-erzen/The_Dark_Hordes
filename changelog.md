@@ -3,6 +3,8 @@ The Dark Hordes - Changelog
 
 Version 1.99.3-dev:
 -------------------
+* Language and i18n:
+  * Updated translations: Japanese.
 
 
 Version 1.99.3:
