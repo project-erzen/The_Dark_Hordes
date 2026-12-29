@@ -4,15 +4,19 @@ The Dark Hordes - Changelog
 Version 1.99.3-dev:
 -------------------
 * General:
-  * Changed RISE_UP so that units on the village will not turn into WCs.
+  * Changed the RISE_UP macro so that units on the village will not turn into WCs.
 
 * Language and i18n:
   * Updated translations: Japanese.
 
 * Scenarios:
+  * 12 - Assault on Alduin:
+    * Set some aspects for enemy AIs.
   * 13 - Landfall:
     * Replaced some guard units with Shock Troopers/Heavy Infantrymen instead of mages.
     * Minor balancing for side 5.
+  * 14 - Elynia:
+    * Set the initial wood-elvish flag for side 3.
 
 * Units:
   * Changed Susanne's trait from dextrous to resilient.
