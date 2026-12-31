@@ -1,8 +1,8 @@
 The Dark Hordes - Changelog
 ===========================
 
-Version 1.99.3-dev:
--------------------
+Version 1.99.4:
+---------------
 * General:
   * Changed the RISE_UP macro so that units on the village will not turn into WCs.
 
